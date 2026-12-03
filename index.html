@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d141c">
+  <meta name="theme-color" content="#171412">
   <meta name="description" content="Sean Crumpler is a Computer Science and Cybersecurity senior at Lenoir-Rhyne University. Explore his IT experience, security projects, and certifications.">
   <title>Sean Crumpler | Cybersecurity Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -58,18 +58,10 @@
           </ul>
         </div>
         <aside class="hero-card" aria-label="Portfolio highlights">
-          <div class="hero-card-top">
-            <span class="terminal-dot" aria-hidden="true"></span>
-            <span class="terminal-dot" aria-hidden="true"></span>
-            <span class="terminal-dot" aria-hidden="true"></span>
-            <span class="terminal-label">profile.txt</span>
-          </div>
           <div class="hero-card-content">
-            <!-- TODO: Replace the initials with a professional headshot when one is ready. -->
             <div class="hero-identity">
-              <div class="headshot-placeholder" role="img" aria-label="Headshot placeholder with Sean Crumpler's initials">SC</div>
+              <img class="headshot-image" src="images/headshot.jpg" alt="Sean Crumpler">
               <div>
-                <p class="mono-label">PROFILE</p>
                 <p class="identity-name">Sean Crumpler</p>
                 <p class="identity-role">Cybersecurity &amp; IT</p>
               </div>
@@ -80,9 +72,9 @@
             <p class="mono-label">MY APPROACH</p>
             <p class="focus-note">Curious by nature. Reliable on a team. Always ready to learn from the evidence.</p>
             <div class="hero-stats">
-              <div><span class="stat-number">03</span><span class="stat-caption">featured labs</span></div>
-              <div><span class="stat-number">02</span><span class="stat-caption">certifications</span></div>
-              <div><span class="stat-number">01</span><span class="stat-caption">team mindset</span></div>
+              <div><span class="stat-number">03</span><span class="stat-caption">Projects</span></div>
+              <div><span class="stat-number">02</span><span class="stat-caption">Certifications</span></div>
+              <div><span class="stat-number">02</span><span class="stat-caption">IT Experience</span></div>
             </div>
           </div>
           <span class="hero-card-glow" aria-hidden="true"></span>
@@ -255,17 +247,26 @@
                   <li><span>03</span><p>Used Exterro FTK Imager to create an E01 image of the virtual disk and checked that the MD5 hashes matched.</p></li>
                   <li><span>04</span><p>Added the image to FTK Imager, navigated to the forensic volume, and recovered the deleted file’s contents.</p></li>
                 </ol>
-                <!-- TODO: Replace the image paths below with your FTK Imager screenshots. -->
                 <div class="image-grid">
                   <figure class="evidence-figure">
-                    <img class="project-shot" src="images/ftk-evidence-tree.png" alt="FTK Imager evidence tree showing the forensic volume">
-                    <figcaption class="image-fallback">Add an FTK Imager evidence-tree screenshot here</figcaption>
-                    <figcaption>Evidence tree and mounted image</figcaption>
+                    <img class="project-shot" src="images/forensic-vhd-volume.png" alt="Windows Disk Management showing the NTFS forensic test volume on a virtual disk">
+                    <figcaption class="image-fallback">Forensic test volume screenshot unavailable</figcaption>
+                    <figcaption>Prepared NTFS test volume in Windows Disk Management</figcaption>
                   </figure>
                   <figure class="evidence-figure">
-                    <img class="project-shot" src="images/secret-file-recovery.png" alt="FTK Imager view of the recovered Secret.txt file">
-                    <figcaption class="image-fallback">Add a recovered Secret.txt screenshot here</figcaption>
-                    <figcaption>Recovered file contents</figcaption>
+                    <img class="project-shot" src="images/ftk-md5-verification.png" alt="FTK Imager verification window showing matching computed and stored MD5 hashes">
+                    <figcaption class="image-fallback">FTK Imager verification screenshot unavailable</figcaption>
+                    <figcaption>MD5 verification result for the E01 image</figcaption>
+                  </figure>
+                  <figure class="evidence-figure">
+                    <img class="project-shot" src="images/ftk-evidence-tree.png" alt="FTK Imager evidence tree showing the mounted E01 image and forensic NTFS volume">
+                    <figcaption class="image-fallback">FTK Imager evidence-tree screenshot unavailable</figcaption>
+                    <figcaption>Mounted E01 image and forensic volume</figcaption>
+                  </figure>
+                  <figure class="evidence-figure">
+                    <img class="project-shot" src="images/secret-file-recovery.png" alt="FTK Imager listing the recovered Secret.txt file; file contents are cropped out">
+                    <figcaption class="image-fallback">Recovered Secret.txt screenshot unavailable</figcaption>
+                    <figcaption>Secret.txt located in the evidence image; contents omitted</figcaption>
                   </figure>
                 </div>
                 <p class="project-outcome"><strong>Outcome:</strong> I confirmed that deleting a file does not necessarily remove its contents from the disk image, and practiced documenting image verification before analysis.</p>
@@ -303,19 +304,46 @@
           </div>
         </article>
 
-        <!-- TODO: Replace this placeholder with a third project or lab when it is ready to share. -->
-        <article class="project-card project-placeholder">
+        <article class="project-card">
           <div class="project-number">03</div>
           <div class="project-main">
             <div class="project-heading">
               <div>
-                <p class="project-meta">NEXT PROJECT / COMING SOON</p>
-                <h3>A new lab is in progress</h3>
+                <p class="project-meta">DATABASE MANAGEMENT / GROUP APPLICATION PROJECT</p>
+                <h3>GTSM Entertainment: Gaming Community Platform</h3>
               </div>
-              <span class="project-type">Placeholder</span>
+              <span class="project-type">Team project</span>
             </div>
-            <p class="project-summary">I’m making room for the next project I can document with clear goals, evidence, and takeaways.</p>
-            <p class="placeholder-note"><span aria-hidden="true">＋</span> Project details will be added here.</p>
+            <p class="project-summary">I worked with a group to build a Discord-inspired concept for gamers to connect around games, find communities, and share posts. I developed a Python and Streamlit web interface that reads and updates records in a MySQL database.</p>
+            <ul class="tag-list project-tags">
+              <li>Python</li><li>Streamlit</li><li>MySQL</li><li>SQL</li><li>Relational data</li><li>Git &amp; .gitignore</li>
+            </ul>
+            <details class="project-details">
+              <summary>View project details <span class="summary-arrow" aria-hidden="true">↓</span></summary>
+              <div class="details-content">
+                <ol class="step-list">
+                  <li><span>01</span><p>I contributed to a group project with the goal of creating a social space for gamers to share updates and find gaming communities.</p></li>
+                  <li><span>02</span><p>I built Streamlit views for a community feed, profile selection and creation, creating posts, managing my posts, and browsing the groups view. The post workflow supports creating, editing, and deleting posts.</p></li>
+                  <li><span>03</span><p>I connected the application to MySQL through a database layer. The schema relates records such as users, posts, groups, games, and linked gaming accounts using primary and foreign keys; my SQL coursework also included search queries, filters, and a reporting view.</p></li>
+                  <li><span>04</span><p>I used a <code>.gitignore</code> rule in VS Code to keep local Streamlit database credentials out of version control, so each teammate could configure their own credentials after cloning the repository.</p></li>
+                </ol>
+                <p class="project-outcome"><strong>What I learned:</strong> I gained experience connecting a user interface to a relational database, separating application and database responsibilities, and thinking about how records and relationships support application features.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- TODO: Add a project description here when the next project is ready to share. -->
+        <article class="project-card project-placeholder">
+          <div class="project-number">+</div>
+          <div class="project-main">
+            <div class="project-heading">
+              <div>
+                <p class="project-meta">MORE PROJECTS / IN PROGRESS</p>
+                <h3>More projects coming soon...</h3>
+              </div>
+              <span class="project-type">In progress</span>
+            </div>
           </div>
         </article>
       </div>
@@ -434,43 +462,6 @@
     </div>
   </footer>
 
-  <script>
-    // Keep the mobile menu keyboard-accessible and dismiss it after navigation.
-    const menuButton = document.querySelector(".menu-toggle");
-    const menu = document.querySelector("#primary-menu");
-
-    menuButton.addEventListener("click", () => {
-      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isExpanded));
-      menu.classList.toggle("is-open", !isExpanded);
-    });
-
-    menu.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        menuButton.setAttribute("aria-expanded", "false");
-        menu.classList.remove("is-open");
-      });
-    });
-
-    // Use the provided fallback captions when screenshot files have not been added yet.
-    document.querySelectorAll(".project-shot").forEach((image) => {
-      const showImage = () => {
-        image.classList.add("is-loaded");
-        image.nextElementSibling.hidden = true;
-      };
-      const showFallback = () => {
-        image.classList.remove("is-loaded");
-        image.nextElementSibling.hidden = false;
-      };
-
-      image.addEventListener("load", showImage);
-      image.addEventListener("error", showFallback);
-      if (image.complete) {
-        image.naturalWidth > 0 ? showImage() : showFallback();
-      }
-    });
-
-    document.querySelector("#current-year").textContent = new Date().getFullYear();
-  </script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
